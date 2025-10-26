@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Portfolio Landing Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f4f4f4;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 40px;
+      background: #000;
+      color: #fff;
+    }
+
+    .menu a {
+      color: #ddd;
+      margin-left: 15px;
+      text-decoration: none;
+    }
+
+    .menu a:hover {
+      color: #ff6600;
+    }
+
+    /* HERO SECTION - FLEXBOX */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 40px;
+      background: #fff;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .btn {
+      background: #ff6600;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      cursor: pointer;
+    }
+
+    /* PROFILE IMAGE */
+    .profile {
+      width: 260px;
+      border-radius: 8px;
+    }
+
+    /* SKILLS SECTION - GRID */
+    .skills {
+      text-align: center;
+      padding: 40px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+    }
+
+    /* POSITIONING */
+    .contact-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #000;
+      color: #fff;
+      padding: 12px 18px;
+      border-radius: 30px;
+      text-decoration: none;
+    }
+
+    /* RESPONSIVE DESIGN */
+    @media(max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text {
+        max-width: 100%;
+        margin-bottom: 20px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media(max-width: 480px) {
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .menu {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <h2 class="logo">MyPortfolio</h2>
+    <nav class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Projects</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Hello, I'm a Web Developer</h1>
+      <p>I love creating beautiful responsive websites using HTML, CSS & JS.</p>
+      <button class="btn">Hire Me</button>
+    </div>
+    <img src="./image/mypic.png" alt="Profile Image" class="profile">
+  </section>
+
+  <section class="skills">
+    <h2>My Skills</h2>
+    <div class="grid">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React</div>
+      <div class="card">Node.js</div>
+      <div class="card">Git & GitHub</div>
+    </div>
+  </section>
+
+  <a href="https://soumojitshomeblog.vercel.app/links/" target="_blank" class="contact-btn">Links</a>
+
+</body>
+
+</html>
